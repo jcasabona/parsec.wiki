@@ -1,0 +1,12 @@
+Here, I will list some resources that I am using throughout development. 
+
+## Planning
+
+(Style Tiles)[http://styletil.es/]
+(Kuler)[https://color.adobe.com/]
+(Google Fonts)[https://www.google.com/fonts]
+
+## Development
+
+(underscores)[underscores.me]
+(Millennium Flights Repo)[https://github.com/jcasabona/millennium-flights]
