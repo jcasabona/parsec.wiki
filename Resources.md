@@ -11,3 +11,4 @@ Here, I will list some resources that I am using throughout development.
 * [Underscores](http://underscores.me)
 * [Millennium Flights Repo](https://github.com/jcasabona/millennium-flights)
 * [Picturefill.js](http://scottjehl.github.io/picturefill/)
+* [Justify for Navigation](http://rwdwp.com/101)
