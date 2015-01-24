@@ -8,5 +8,6 @@ Here, I will list some resources that I am using throughout development.
 
 ## Development
 
-* [underscores](http://underscores.me)
+* [Underscores](http://underscores.me)
 * [Millennium Flights Repo](https://github.com/jcasabona/millennium-flights)
+* [Picturefill.js](http://scottjehl.github.io/picturefill/)
