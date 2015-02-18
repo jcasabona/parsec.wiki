@@ -12,3 +12,4 @@ Here, I will list some resources that I am using throughout development.
 * [Millennium Flights Repo](https://github.com/jcasabona/millennium-flights)
 * [Picturefill.js](http://scottjehl.github.io/picturefill/)
 * [Justify for Navigation](http://rwdwp.com/101)
+* [Fontastic.Me](http://fontastic.me)
